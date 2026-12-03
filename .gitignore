@@ -1,0 +1,36 @@
+
+
+# Local secrets, dependencies, and generated files
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+target/
+.gradle/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Fresh browser-run artifacts; existing evidence remains tracked.
+screenshots/
+test_report.html
